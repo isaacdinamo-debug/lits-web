@@ -1,0 +1,1 @@
+import{r as e}from"./atribucion.Cn52Ze1N.js";import{n as t,r as n}from"./medicion.lOKBzBLB.js";document.addEventListener(`astro:page-load`,()=>{let r=t(),i=r.propiedad_slug;i&&(e(i),n(`ver_propiedad`,{...r,items:[{item_id:i,item_category:r.tipo_prop,item_brand:r.origen_prop,item_list_id:r.proyecto_id}]}))});

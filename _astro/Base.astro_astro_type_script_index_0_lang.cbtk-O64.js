@@ -1,0 +1,1 @@
+import{n as e}from"./atribucion.Cn52Ze1N.js";import"./leads.DOYgJEHF.js";document.addEventListener(`astro:page-load`,e);
